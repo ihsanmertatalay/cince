@@ -308,6 +308,10 @@
 | 原文 | 译名 |
 |---|---|
 | ilham / ilhamî | 默示 / 得自默示的（不用“灵感”） |
+| Bâis（尊名） | 使死者复活者 |
+| vâhidiyet içinde ehadiyet | 普遍一性之中的独特一性 |
+| nizam ve mizan（宇宙中的） / Mizan（后世的） | 秩序与衡量 / 天秤 |
+| dinsizlik | 无宗教（不作“不信宗教”） |
 | tiryak, panzehir / iksir / deva | 解药 / 灵药 / 良药 |
 | hüsn-ü zan / sû'-i zan | 善意的猜想 / 恶意的猜想 |
 | ehl-i hak / ehl-i hakikat | 持守真理之人 / 真理之士 |
