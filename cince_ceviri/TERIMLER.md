@@ -350,3 +350,49 @@ Muhammed 穆罕默德；Ahmed 艾哈迈德；Âdem 阿丹；Nuh 努哈；İbrahi
 | Bağdad / Şam / Haleb / Mısır / Yemen / Habeş / İran / Hind | 巴格达 / 大马士革 / 阿勒颇 / 埃及 / 也门 / 阿比西尼亚 / 伊朗 / 印度 |
 | Rusya, Rus / İngiliz / Yunan / Ermeni, Taşnak / Kosturma / Volga | 俄国、俄国人 / 英国人 / 希腊 / 亚美尼亚人、达什纳克党 / 科斯特罗马 / 伏尔加河 |
 | Mercury, Mars… / Kehkeşan / Manzume-i Şemsiye | 水星、火星…… / 银河 / 太阳系 |
+
+### 前四部书审校后统一的译名
+| 原文 | 译名 |
+|---|---|
+| ehl-i dünya / ehl-i hakikat / ehl-i hak / ehl-i tahkik, muhakkikîn | 世俗之人 / 真理之士 / 持守真理之人 / 求证之士（求证的学者） |
+| بِاسْمِهِ سُبْحَانَهُ / Esselâmü aleyküm ve rahmetullahi ve berekâtühü (ebeden daimen) | 奉超绝万物、清净无缺的真主之名 / 愿真主的平安、仁慈与吉庆（永远）降临你们 |
+| El-Bâkî Hüve'l-Bâkî / Yâ Bâki Ente'l-Bâki | 唯有祂，才是永存者 / 永存者啊，唯有祢是永存的 |
+| Aziz, sıddık kardeşlerim / inşâallah / lillahilhamd | 我亲爱而虔信的兄弟们 / 若真主意欲 / 赞颂归于真主 |
+| nokta-i istinad / nokta-i istimdad / intisab | 倚靠之点 / 求助之点 / 归属 |
+| aşk-ı mecazî, mecazî mahbub / aşk-ı hakikî | 假借的爱、假借的所爱者 / 真正的爱 |
+| müsbet / menfî milliyet / unsuriyet / hamiyet, hamiyet-füruş | 积极的 / 消极的民族主义 / 种族主义 / 热忱、兜售民族大义的人 |
+| şerik（论真主独一时） | 伙伴（不用“配偶”） |
+| feyz / iltifat / himmet / teveccüh-ü âmme (nâs) | 恩流（恩泽）/ 垂顾 / 提携（志气）/ 公众的好感（众人的垂青） |
+| meşreb / meslek | 旨趣、志趣（道乘的：道风；不用“性向”）/ 道路 |
+| damar（比喻性情） | 弱点、习气、癖性、筋脉（不用“脉络”） |
+| cihad, mücahede | （为主道）奋斗 |
+| istidrac / tahdis-i nimet / iktiran | 欲擒故纵 / 宣示恩典 / 相伴并至 |
+| hiss-i kabl-el vuku / tefe'ül / istihraç | 预感 / 开卷求兆 / 推演（所得） |
+| meczub / şatahat / seyr ü sülûk | 神痴 / 醉境狂言 / 修道历程 |
+| kabul-ü adem / adem-i kabul | 接受其不存在 / 不接受 |
+| cevher-i ferd / devir ve teselsül / hudûs, imkân | 不可再分的微粒 / 循环与无穷连锁 / 有始性、可能性 |
+| küll, cüz' / küllî, cüz'î | 整体、部分 / 普遍的（普遍者）、个别的（个别者） |
+| kayyumiyet / hallakıyet / faaliyet / fettahiyet / ferdiyet | 维护万物之性 / 创造 / 能动 / 开启之性 / 独一无偶性 |
+| Evvel / Âhir / Zahir / Bâtın（尊名） | 最先者 / 最后者 / 外显者 / 内隐者 |
+| mimsiz medeniyet | 去掉字母“米姆”便只剩“卑劣”二字的文明 |
+| ihsan（人对人） / riya（对权势） | 施惠、施舍 / 虚伪逢迎（为名声：沽名钓誉） |
+| hukuk-u medeniye / kanun-u esasî / esaret | 公民权利 / 根本法律 / 囚居（流放）、被俘（战争） |
+| gizli komite, zındıka komitesi / cem'iyet / Meşihat-ı İslâmiye / Şeyhülislâm / Dâr-ül Hikmet-il İslâmiye | 秘密委员会、异端委员会 / 社团 / 伊斯兰总教长公署 / 伊斯兰总教长 / 伊斯兰智慧院 |
+| kararname / itirazname / ittihamname / makam-ı iddia / medar-ı mes'uliyet / tecrid-i mutlak / haps-i münferid / mevkuf | 判决书 / 异议书 / 指控书 / 控方 / 归罪的理由 / 完全隔离 / 单独囚禁 / 在押者 |
+| hürriyet (1908) / Harb-i Umumî / İttihad ve Terakki | 立宪自由（宣布自由）/ 世界大战 / 联合与进步党 |
+| Evvelâ / Sâniyen / Sâlisen / Râbian | 首先 / 其次 / 第三 / 第四 |
+| Leyle-i Berat / Leyle-i Regaib / şuhur-u selâse / Cuma gecesi | 赦免之夜 / 厚赐之夜 / 三个吉庆的月份 / 聚礼日前夜 |
+| teksir / Nur mecmuaları / fütuhat-ı Nuriye / hizmet-i imaniye ve Kur'aniye | 油印 / 《光明》文集 / 《光明》的胜利 / 为信仰与《古兰经》服务 |
+| rabıta-i mevt / tûl-i emel / tefani, fena fi-l ihvan | 系念死亡 / 希冀绵长 / 相互消融、消融于弟兄 |
+| mana-yı sarih / işarî / remzî / mecazî ; maariz-ül kelâm / müstetbeat-üt terakib / mâsadak | 明言之义 / 提示之义 / 隐示之义 / 转义；言语的旁示 / 语句的附随之义 / 切合者（例证） |
+| bab / rica / takriz / istirhamname | 第N节 / 第N希望 / 题跋 / 陈情书 |
+| Âyet-ül Kübra 各级末尾的 “denilmiştir” | 就是这样说的 |
+| Minhac-üs Sünne / Mirkat-üs Sünne ve Tiryaku Maraz-ıl Bid'a / Hikmet-ül İstiaze / İşarat-ı Seb'a / Tefekkürname | 《圣行之大道》/《圣行的阶梯与异端新俗之病的解药》/《求护佑的智慧》/《七种提示》/《参悟录》 |
+| Zühre / Şu'le / Habbe / Şemme / Zerre / Hubab（论文名） | 《花朵篇》/《光焰篇》/《谷粒篇》/《一缕馨香》/《微粒篇》/《水泡篇》 |
+| Tesettür Risalesi / Küçük Sözler / Nur Çeşmesi / Siracü's-Sürc / Rehber | 《遮蔽篇》/《短言集》/《光明之泉》/《众灯之灯》/《指南》 |
+| Hizb-ül Kur'an / Miftah-ül İman / Maidet-ül Kur'an / Sebilürreşad | 《古兰经诵本》/《信仰之钥》/《古兰经的筵席》/《正道之路》 |
+| Süyutî / Münzirî, et-Terğib / İbn-i Adiy, el-Kâmil / İbn-i Hibban / el-Bidâye / Ebu Nuaym | 苏尤蒂 / 蒙济里《劝善戒恶》/ 伊本·阿迪《孱弱传述人全录》/ 伊本·希班《圣训实录》/《始末录》/ 艾卜·努埃姆 |
+| Zinnureyn / Şah-ı Velayet / Amr İbn-ül Âs / Cafer / Sa'd İbn-i Ebî Vakkas | “拥有两道光明者” / 贤者之王 / 阿慕尔·本·阿斯 / 贾法尔 / 赛尔德·本·艾比·宛葛斯 |
+| Sıffîn / Vak'a-i Cemel / Suffe / irhasat / hâtif | 隋芬 / 骆驼之战 / 廊棚（弟子）/ 圣前预兆 / 幽中呼唤者 |
+| para / kuruş / dirhem | 帕拉（“beş para etmez”类习语用“铜板”）/ 库鲁什 / 迪尔汗 |
+| elif, lâm…（字母名） | 艾利夫、拉姆…… |
