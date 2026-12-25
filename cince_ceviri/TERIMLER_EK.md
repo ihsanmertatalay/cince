@@ -377,3 +377,11 @@
 | Ali Rıza / Nevzad / Sarıbıçak / Kel Ali | 阿里·勒扎 / 奈夫扎德 / 萨勒布恰克 / “光头”阿里 |
 | Elaziz / Beytüşşebab / Nis | 埃拉泽 / 贝伊图舍巴普 / 尼斯 |
 | Ağrı (Ararat) Dağı | 阿勒山（亚拉腊山） |
+| siyaset topuzu / nur topuzu | 政治的大棒 / 光明的大棒 |
+| yasakçı（心中、头脑中的） | 看守者 |
+| ruhsata tâbi' olmak / azimet | 采取从宽的办法 / 从严 |
+| beraet | 宣判无罪、获判无罪 |
+| Bâki Hak | 永存的真理者 |
+| âyet-i Nur | 光明经文 |
+| Barla yaylası / yayla | 巴尔拉高原 / 高山牧场 |
+| hakaik-i imaniye | 信仰的真理（后接“的”时：信仰之真理的……） |
