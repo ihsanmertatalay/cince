@@ -2,7 +2,7 @@
 
 Bu depoda Külliyat'ın Türkçe aslı durur: 50 kitap, 10.579 sayfa. Asıl metinler kaynaktaki hâliyle, değiştirilmeden saklanır.
 
-Çince çeviri ayrı bir klasördedir: `cince_ceviri/` (şimdilik `01_sozler`, `02_mektubat`, `03_lemalar`, `04_sualar`). Her kitabın klasöründe:
+Çince çeviri ayrı bir klasördedir: `cince_ceviri/` (şimdilik `01`–`07`, `10` ve `15`. kitaplar). Her kitabın klasöründe:
 - `bolumler/`: bölümler ayrı dosyalarda; `<kod>_zh_tam.md`: kitabın tamamı
 - `<kod>_zh.jsonl`: aslındaki sayfa numaralarıyla sayfa sayfa
 

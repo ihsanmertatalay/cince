@@ -374,7 +374,7 @@ Muhammed 穆罕默德；Ahmed 艾哈迈德；Âdem 阿丹；Nuh 努哈；İbrahi
 | küll, cüz' / küllî, cüz'î | 整体、部分 / 普遍的（普遍者）、个别的（个别者） |
 | kayyumiyet / hallakıyet / faaliyet / fettahiyet / ferdiyet | 维护万物之性 / 创造 / 能动 / 开启之性 / 独一无偶性 |
 | Evvel / Âhir / Zahir / Bâtın（尊名） | 最先者 / 最后者 / 外显者 / 内隐者 |
-| mimsiz medeniyet | 去掉字母“米姆”便只剩“卑劣”二字的文明 |
+| mimsiz medeniyet | 去掉字母“米目”便只剩“卑劣”二字的文明 |
 | ihsan（人对人） / riya（对权势） | 施惠、施舍 / 虚伪逢迎（为名声：沽名钓誉） |
 | hukuk-u medeniye / kanun-u esasî / esaret | 公民权利 / 根本法律 / 囚居（流放）、被俘（战争） |
 | gizli komite, zındıka komitesi / cem'iyet / Meşihat-ı İslâmiye / Şeyhülislâm / Dâr-ül Hikmet-il İslâmiye | 秘密委员会、异端委员会 / 社团 / 伊斯兰总教长公署 / 伊斯兰总教长 / 伊斯兰智慧院 |
@@ -395,4 +395,4 @@ Muhammed 穆罕默德；Ahmed 艾哈迈德；Âdem 阿丹；Nuh 努哈；İbrahi
 | Zinnureyn / Şah-ı Velayet / Amr İbn-ül Âs / Cafer / Sa'd İbn-i Ebî Vakkas | “拥有两道光明者” / 贤者之王 / 阿慕尔·本·阿斯 / 贾法尔 / 赛尔德·本·艾比·宛葛斯 |
 | Sıffîn / Vak'a-i Cemel / Suffe / irhasat / hâtif | 隋芬 / 骆驼之战 / 廊棚（弟子）/ 圣前预兆 / 幽中呼唤者 |
 | para / kuruş / dirhem | 帕拉（“beş para etmez”类习语用“铜板”）/ 库鲁什 / 迪尔汗 |
-| elif, lâm…（字母名） | 艾利夫、拉姆…… |
+| elif, lâm…（字母名） | 艾利夫、俩目……（作语法虚词的 lâm：拉姆） |

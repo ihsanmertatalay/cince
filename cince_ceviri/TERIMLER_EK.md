@@ -345,3 +345,35 @@
 | Ağrı Dağı / Çam Dağı | 亚拉腊山 / 松山 | 阿勒山、阿拉拉特山 / 松树山 |
 | Şeyh Said / Şeyh Sünusî | 谢赫·赛义德 / 谢赫·赛努西（“谢赫”后加间隔号；“毛拉”后不加） | 谢赫赛义德 |
 | 出处中的著者：İbnü'l-Cevzî / Taberî | 伊本·焦齐（8）/ 塔百里（4） | 伊本·焦济（4）/ 泰伯里（1） |
+
+## 统稿时统一的译法（全部各卷通用）
+
+| 原文 | 译法 |
+|---|---|
+| erkân-ı imaniye / rükn-ü imanî | 信仰的支柱 |
+| Kur'an tefsiri（名词） | 经注 |
+| Hazret-i …（圣门弟子、贤者） | ……尊者（“圣人”只用于先知） |
+| elif / lâm / mim / nun（字母名） | 艾利夫 / 俩目 / 米目 / 努奈 |
+| Risalet-ün Nur（阿拉伯语书名形式） | 《光明之论》 |
+| Risale-i Nur tercümanı | 《光明论集》的诠释者 |
+| i'lâ-yı Kelimetullah | 高扬真主的言语 |
+| istibdad-ı mutlak | 绝对的专制 |
+| uhuvvet | 兄弟情谊 |
+| hıllet | 挚友之情 |
+| hadîs-i kudsî | 主言圣训 |
+| cehl-i mürekkeb | 双重无知 |
+| ülema-üs sû' | 恶劣的学者 |
+| keşf ü şuhud | 开显与亲见 |
+| sırran tenevverat | 在隐秘中焕发光明 |
+| teberrük（礼物） | 沾吉之礼 |
+| Medrese-i Nuriye / dershane-i Nuriye | 光明经学院 / 光明学堂 |
+| mekteb-i irfan | 知识学校 |
+| Meşihat(-i İslâmiye) | （伊斯兰）总教长公署 |
+| Mahkeme-i Kübra'ya Şekva / Büyük Müdafaat | 《向最高的大法庭的控诉》 / 《长篇辩护词》 |
+| Evrad-ı Bahaiye | 《白哈乌丁日课》 |
+| çilehane | 苦修室 |
+| Hulusi-i Sâni / Hulusi-i Sâlis | 第二胡鲁西 / 第三胡鲁西 |
+| Üveys-i Karanî / Seyda / Lokman Hakîm | 乌韦斯·盖尔尼 / 塞伊达 / 哲人鲁格曼 |
+| Ali Rıza / Nevzad / Sarıbıçak / Kel Ali | 阿里·勒扎 / 奈夫扎德 / 萨勒布恰克 / “光头”阿里 |
+| Elaziz / Beytüşşebab / Nis | 埃拉泽 / 贝伊图舍巴普 / 尼斯 |
+| Ağrı (Ararat) Dağı | 阿勒山（亚拉腊山） |
