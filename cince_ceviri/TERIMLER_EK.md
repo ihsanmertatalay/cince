@@ -1,4 +1,4 @@
-# 第五至十五部补充术语（《TERIMLER.md》的续表，两表并用；已见于该表者不重列）
+# 第五至五十部补充术语（《TERIMLER.md》的续表，两表并用；已见于该表者不重列）
 
 用法：一行多词以“ / ”依次对应；圆括号内是语境说明或可省部分，不抄进译文。
 
@@ -303,6 +303,75 @@
 | Leyle-i Mi'rac / Receb / Şaban / Ramazan / Muharrem / Rebi-ül evvel | 登霄之夜 / 赖哲卜月 / 舍尔邦月 / 斋月 / 穆哈兰姆月 / 赖比尔·敖外鲁月 |
 | Şevval / Zilhicce / Arefe / Ramazan Bayramı / Kurban Bayramı | 闪瓦鲁月 / 都尔黑哲月 / 阿拉法特日（节前日） / 开斋节 / 宰牲节 |
 | Teşrin-i evvel, Teşrin-i sâni / Kânun-u evvel, Kânun-u sâni | 十月、十一月 / 十二月、一月 |
+
+### 第十六至五十部（小册）补充
+| 原文 | 译名 |
+|---|---|
+| ilham / ilhamî | 默示 / 得自默示的（不用“灵感”） |
+| tiryak, panzehir / iksir / deva | 解药 / 灵药 / 良药 |
+| hüsn-ü zan / sû'-i zan | 善意的猜想 / 恶意的猜想 |
+| ehl-i hak / ehl-i hakikat | 持守真理之人 / 真理之士 |
+| talebe, şakird（《光明论集》的） / sahabe | 学生 / 圣门弟子 |
+| ittihad-ı İslâm / cemahir-i müttefika-i İslâmiye / Cemahir-i Müttefika-i Amerika | 伊斯兰的联合 / 伊斯兰合众国 / 美利坚合众国 |
+| zaruriyat-ı diniye | 宗教的必信必行之事 |
+| düstur-u cidal / düstur-u teavün | 争斗的准则 / 互助的准则 |
+| kuvve-i dafia | 防御之力 |
+| ecel-i muayyen / rızk-ı mukannen | 确定的寿限 / 依法度配给的给养 |
+| cevher-i ferd | 不可再分者 |
+| fâil-i muhtar | 自由抉择的行为者 |
+| muhat / muhit（küll、külliyat） | 被涵括者 / 涵括者 |
+| kanun-u emrî | 属于命令界的法则 |
+| vücud-u misalî / arazî vücud-u haricî | 影像的存在 / 偶性的外在存在 |
+| imkân-ı zâtî / imkân-ı zihnî | 自身的可能性 / 思想上的可能性 |
+| kaziye-i daime / kaziye-i vaktiye-i münteşire / aks-i nakîz | 恒常命题 / 时间不定的命题 / 换质位法 |
+| ukûl-ü aşere | 十大理智 |
+| Heme ezost / Heme ost | “万有由祂” / “万有即祂” |
+| Fena fillah / Nakşibendî rabıtası | 消融于真主 / 系念（道乘的联系） |
+| hangâh / Mevlevî | 修道的院舍 / 毛拉维修士（毛拉维道乘修士） |
+| ledünniyat / ulûm-u hafiye | 直承于主的知识 / 隐秘之学 |
+| vahy-i sarihî / vahy-i zımnî | 明示的启示 / 隐含的启示 |
+| hamele-i arş / Sevr ve Hut（天使名） | 担负阿尔什的天使 / “公牛”与“大鱼” |
+| Kalû Belâ | 应答“怎么不是呢”的原初盟约之日 |
+| haşr-i cismanî / mâba'dü-l haşir | 肉体的复活 / 复活集合之后的境地 |
+| Deyyan / Mennan / Mütekellim-i Ezelî | 报偿者 / 广施恩惠者 / 无始的言说者 |
+| Seb'a Semavat | 七层天 |
+| fırka-i naciye / sevad-ı a'zam / ümmet-i merhume | 得救的派别 / 最广大的大众 / 蒙慈悯的教民 |
+| farz-ı ayn / farz-ı kifaye | 个人必尽的主命 / 由部分人承担便已足够的主命 |
+| fetva-yı mahz / kazayı tazammun eden fetva | 纯粹的教法判令 / 包含着判决的教法判令 |
+| Musavvibe / Tahtieci | 皆正派 / 判误派 |
+| maslahat-ı mürsele / harec | 未经明文规定的公益 / 烦难 |
+| kısas / hadd-i şer'î / karz-ı hasen | 抵偿 / 教法所定的刑罚 / 善债 |
+| zimmî / muahid / mürted / Dâr-ı Harb | 受保护民 / 订有和约的不信者 / 叛教者 / 战争之地 |
+| salât-ül küsuf / husuf / yağmur namazı | 日食拜 / 月食拜 / 求雨拜 |
+| taaddüd-ü zevcat / tesettür | 一夫多妻 / 遮蔽羞体 |
+| hürriyet-i şer'iye / meşrutiyet-i meşrua / meşveret-i şer'iye | 合乎教法的自由 / 合乎教法的立宪 / 合乎教法的协商 |
+| istibdad-ı manevî / adem-i merkeziyet / muhtariyet | 精神专制 / 地方分权 / 自治 |
+| hâkimiyet-i milliye / hamiyet-i diniye / sehavet-i milliye | 民族的主权 / 宗教热忱 / 民族慷慨 |
+| ittihad-ı millî / muhabbet-i milliye / Kürdçülük / Türkçülük | 民族的联合 / 民族之爱 / 库尔德主义 / 突厥主义 |
+| teşebbüs-ü şahsî / fikr-i infiradî | 个人的进取精神 / 个人主义的想法 |
+| hakkın hatırı | 真理的情面 |
+| yed-i beyza-i Musa / urvet-ül vüska | 穆萨的白手 / 坚实的把柄 |
+| tavaif-i mülûk / beylik | 诸侯割据 / 割据领地 |
+| Kadıasker / Sadaret / Encümen-i şûra / Zabtiye Nâzırı / evkaf | 军法大法官 / 首相府 / 协商会议 / 警务大臣 / 宗教基金 |
+| Jön Türkler / İttihadcılar / Yeniçeriler / dönme | 青年土耳其党人 / 联合派 / 耶尼切里军团 / 假改宗者 |
+| Sulh Ceza / Asliye Ceza / Ağır Ceza Mahkemesi | 治安刑事法庭 / 刑事初审法庭 / 重罪法庭 |
+| ifade / adem-i takib / hey'et-i hâkime | 供述 / 不予起诉 / 合议庭 |
+| dinsizlik / ifsad komiteleri | 无宗教委员会 / 从事败坏的委员会 |
+| lâiklik prensibi / engizisyon / siyonizm / komünizm / Kemalizm | 世俗主义的原则 / 宗教裁判所 / 犹太复国主义 / 共产主义 / 凯末尔主义 |
+| Tanin / Mizan Ceridesi / Dinî Ceride / İslâm Mecmuası | 《塔宁报》 / 《天秤报》 / 《宗教报》 / 《伊斯兰杂志》 |
+| Ayastafanos / Şehzadebaşı / Toptaşı / Yıldız（宫） / Beyaz Saray | 圣斯特凡诺 / 谢赫扎德巴什 / 托普塔舍 / 耶尔德兹 / 白宫 |
+| Zübeyr Gündüzalp / Tahirî Mutlu / Hüsnü Bayram / Abdullah Yeğin | 祖拜尔·京迪扎尔普 / 塔希里·穆特卢 / 许斯尼·巴伊拉姆 / 阿卜杜拉·耶因 |
+| Hazret-i Haydar / Şah-ı Merdan / Sıddık-ı Ekber / Ömer-i Sâni | 哈伊达尔尊者 / “勇士之王” / 至大的虔信者 / 第二欧麦尔 |
+| İbn-i Rüşd / Ebu Yezid-i Bistamî / Sadreddin-i Konevî / Yunus Emre | 伊本·鲁世德 / 艾卜·叶齐德·比斯塔米 / 萨德鲁丁·古奈维 / 尤努斯·埃姆雷 |
+| İbn-i Cerir-i Taberî / Hüseyin-i Cisrî / Evliya Çelebi / Hızır Bey Çelebi | 伊本·哲利尔·塔百里 / 侯赛因·吉斯里 / 艾弗里雅·切莱比 / 赫迪尔·贝伊·切莱比 |
+| Rüstem-i Zâl / Tübba' / Seyf İbn-i Zîyezen / Şıkk ve Satih | 扎勒之子鲁斯塔姆 / 图白 / 赛义夫·本·齐·叶赞 / 希格与萨蒂赫 |
+| Mister Karlayl / Güstav Löbon / Vels / Hügo / Göte / Molyer | 卡莱尔先生 / 古斯塔夫·勒庞 / 威尔斯 / 雨果 / 歌德 / 莫里哀 |
+| Barbaros Hayreddin / Hindenburg / Klemanso | 巴巴罗萨·海雷丁 / 兴登堡 / 克列孟梭 |
+| Beyhakî, es-Sünenü'l-Kübrâ / Kurtubî, el-Câmi' / Dürretü'l-Vâizîn | 拜哈基《大圣训集》 / 古尔图比《古兰经律例总汇》 / 《劝诫者的珍珠》 |
+| Tılsımlar Mecmuası / Tasdik-i Gaybî Mecmuası / Pencereler / Zerrat / Vesvese Risalesi | 《秘符集》 / 《幽玄认可之印》文集 / 《窗篇》 / 《微粒篇》 / 《疑惧篇》 |
+| Nur Külliyatı / meslek-i Nuriye / nurdaş / nurhane / dâr-ül hizmet | 《光明》全集 / 《光明》之道路 / 光明同道 / 光明之家 / 效力之所 |
+| eskimez yazı / terhis tezkeresi | 永不陈旧的文字 / 退役证书 |
+| Emirdağ L. (I) sh. N / Tarihçe sh. N / H. Şamiye sh. N（出处） | （《埃米尔达附函》（一）第 N 页） / （《生平》第 N 页） / （《大马士革讲演》第 N 页） |
 
 ## 需统一
 下表各词前四部译文中写法不一，今后一律用中栏的写法；右栏的写法不用（括号内为出现次数）。
