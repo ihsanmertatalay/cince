@@ -293,3 +293,60 @@ Muhammed 穆罕默德；Ahmed 艾哈迈德；Âdem 阿丹；Nuh 努哈；İbrahi
 | Mi'rac / Kader / Münacat Risalesi | 《登霄篇》/《前定篇》/《祷词篇》 |
 | Gençlik Rehberi / İhtiyar Risalesi / İktisad Risalesi | 《青年指南》/《老年人篇》/《节俭篇》 |
 | kuruş / lira | 库鲁什 / 里拉 |
+
+### 《书信集》《闪光集》《光线集》补充术语
+| 原文 | 译名 |
+|---|---|
+| 章节名：kelime / kısım / risale / misal / emare / şube | 第N句 / 第N部分 / 第N篇论文 / 第N例 / 第N征象 / 第N支 |
+| 章节名：nota / rica / deva / düstur / hüccet / mertebe | 第N札记 / 第N希望 / 第N剂良药 / 第N准则 / 第N论证 / 第N等级 |
+| 章节名：telvih / desise / hikmet / sebeb / vecih / cihet | 第N示意 / 第N诡计 / 第N哲理 / 第N原因 / 第N方面 / 第N方面 |
+| nükteli işaret / remizli nükte | 含精义的第N提示 / 含隐示的第N精义 |
+| Resail-in Nur, Risalet-ün Nur, Nur Risaleleri | 《光明论集》；Nurlar：《光明》诸篇（或《光明论集》） |
+| Nur şakirdleri / talebeleri / Nurcular | 光明学生 |
+| ebced / cifir / makam-ı cifrî, makam-ı ebcedî | 字母数值（艾卜杰德）/ 杰夫尔（字母推算之学）/ 字母数值之和；推算所得的数值用阿拉伯数字 |
+| Hicrî / Rumî tarih | 希吉来历 / 鲁米历；年份用阿拉伯数字 |
+| keramet / ikram-ı İlahî / inayet-i İlahiye | 异迹 / 真主的款待 / 真主的眷顾 |
+| tevafuk / işaret-i gaybiye / ihbar-ı gaybî | 契合 / 来自幽玄的提示 / 来自幽玄的预告 |
+| Medrese-i Yusufiye / Medreset-üz Zehra | 优素福学堂（监狱）/ 宰赫拉学院 |
+| Âl-i Beyt, Ehl-i Beyt | 圣裔（圣门家属） |
+| Hulefa-yı Raşidîn / Emevî / Abbasî | 正统哈里发 / 伍麦叶人 / 阿拔斯人 |
+| Şîa / Alevî / Hâricî / Vehhabî / Râfızî | 什叶派 / 阿里派 / 哈瓦利吉派 / 瓦哈比派 / 拉菲兹派 |
+| muhaddis / sened / mütevatir / sahih / mevzu | 圣训学家 / 传述世系 / 众口相传的 / 确实的（健全的）/ 伪造的 |
+| fakih / fetva / ruhsat / azîmet | 教法学家 / 教法判令 / 从宽 / 从严 |
+| kutub / gavs / mürşid / mürid / tarîkat / tekke / hatme | 枢纽 / 救援者 / 导师（道乘导师）/ 门徒 / 道乘 / 道堂 / 诵结功课 |
+| ihlas / riya / hased / gıybet / uhuvvet / muhabbet | 虔诚（纯正）/ 沽名钓誉 / 嫉妒 / 背谈 / 兄弟情谊 / 喜爱 |
+| iktisad / israf / kanaat / hırs / tesettür | 节俭 / 浪费 / 知足 / 贪求 / 遮蔽 |
+| Sünnet-i Seniye / bid'a | 崇高的圣行 / 异端新俗 |
+| ism-i Ferd, Hayy, Kayyum, Hakem, Adl, Kuddüs | “独一无偶者”“永活者”“维护万物者”“判决者”“至公者”“至洁者”之名 |
+| âyet-i hasbiye / mertebe-i nuriye-i hasbiye | “真主是使我们满足的”那节经文 / 该经文的光明等级 |
+| Celcelutiye / Sekine / Ercuze | 《杰勒杰鲁提叶》/《塞基奈》/《艾尔朱宰》（均为阿里的祷诗） |
+| Hizb-ün Nuriye / Hülâsat-ül Hülâsa / Virdü'l-A'zam | 《光明诵本》/《精华之精华》/《至大诵念》 |
+| Zülfikar / Siracünnur / Sikke-i Tasdik-i Gaybî | 《佐勒菲卡尔》/《光明之灯》/《幽玄认可之印》 |
+| Hutuvat-ı Sitte / Hücumat-ı Sitte / Rumuzat-ı Semaniye | 《六步》/《六种进攻》/《八种隐示》 |
+| Tarihçe-i Hayat / Lâhika / Keramet-i Gavsiye / Keramet-i Aleviye | 《生平》/ 附函 /《救援者异迹篇》/《阿里异迹篇》 |
+| Mu'cizat-ı Ahmediye / Hastalar / Uhuvvet / İhlas / Tabiat / Ramazan Risalesi | 《艾哈迈德的奇迹》/《病人篇》/《兄弟情谊篇》/《虔诚篇》/《自然篇》/《斋月篇》 |
+| Hüccetullah-il Baliga / Elhüccet-üz Zehra | 《真主的确凿论证》/《光辉的论证》 |
+| Divan-ı Harb-i Örfî / İki Mekteb-i Musibetin Şehadetnamesi | 军事法庭 /《两所灾难学校的毕业证书》 |
+| mahkeme / savcı, müddeiumumî / hâkim / iddianame / müdafaa | 法庭 / 检察官 / 法官 / 起诉书 / 辩护（词） |
+| Ağır Ceza Mahkemesi / Mahkeme-i Temyiz / beraet / tahliye | 重罪法庭 / 最高上诉法院 / 宣判无罪 / 释放 |
+| ehl-i vukuf / Diyanet Riyaseti / Heyet-i Vekile / Meclis | 鉴定专家（委员会）/ 宗教事务局 / 内阁 / 议会 |
+| Adliye Vekâleti / Dâhiliye Vekili / Başbakan / vali / kaymakam | 司法部 / 内政部长 / 总理 / 省长 / 县长 |
+| zabıta / jandarma / asayiş / emniyet / nefy, sürgün / tecrid | 警方 / 宪兵 / 治安 / 安全 / 流放 / 隔离 |
+| cumhuriyet / laiklik / irtica, mürteci / komünist / bolşevik / mason | 共和国 / 世俗主义（政教分离）/ 反动复旧、反动分子 / 共产主义者 / 布尔什维克 / 共济会 |
+| Hüsrev / Hulusi / Re'fet Bey / Sabri / Hâfız Ali / Tahirî | 胡斯雷夫 / 胡鲁西 / 雷菲特先生 / 萨卜里 / 哈菲兹·阿里 / 塔希里 |
+| Ceylan / Zübeyr / Mustafa Sungur / Hasan Feyzi / Mehmed Feyzi / Ahmed Feyzi | 杰伊兰 / 祖拜尔 / 穆斯塔法·松古尔 / 哈桑·费齐 / 穆罕默德·费齐 / 艾哈迈德·费齐 |
+| Rüşdü / Süleyman Rüşdü / Galib / Tevfik / Mustafa Çavuş / Âsım Bey / Kuleönülü Mustafa | 吕什迪 / 素莱曼·吕什迪 / 加利卜 / 陶菲克 / 穆斯塔法中士 / 阿绥姆先生 / 库莱奥努的穆斯塔法 |
+| Abdülmecid / Abdurrahman / Hâfız Mehmed / Hoca Sabri / Şamlı Hâfız Tevfik | 阿卜杜勒·麦吉德 / 阿卜杜拉赫曼 / 哈菲兹·穆罕默德 / 萨卜里霍加 / 大马士革人哈菲兹·陶菲克 |
+| Mustafa Kemal / Enver Paşa / Sultan Reşad | 穆斯塔法·凯末尔 / 恩维尔帕夏 / 雷沙德苏丹 |
+| Efendi, Bey / Paşa / Hoca / Hâfız / Molla / Şeyh | 先生 / 帕夏 / 霍加 / 哈菲兹 / 毛拉 / 谢赫 |
+| Ebu Hüreyre / Enes İbn-i Mâlik / Câbir / İbn-i Mes'ud / Muaviye / Talha / Zübeyr | 艾卜·胡莱赖 / 艾奈斯·本·马利克 / 贾比尔 / 伊本·麦斯欧德 / 穆阿维叶 / 泰勒哈 / 祖拜尔 |
+| Hâlid / Ebu Talib / Abdülmuttalib / Halîme / Hatice / Zeyneb / Abbas | 哈立德 / 艾卜·塔里布 / 阿卜杜勒·穆塔里布 / 哈丽麦 / 海迪彻 / 宰纳卜 / 阿拔斯 |
+| Kisra / Kayser / Necaşî / Cengiz / Hülâgu / Zülkarneyn | 科斯鲁 / 恺撒 / 奈加希 / 成吉思 / 旭烈兀 / 左勒盖尔奈英 |
+| Ebû Dâvud / Tirmizî / Nesâî / İbn-i Mâce / Muvatta / İbn-i Hanbel / İbn-i Hibban | 艾卜·达乌德 / 提尔密济 / 奈萨仪 / 伊本·马哲 /《穆宛塔》/ 伊本·罕百里 / 伊本·希班 |
+| Beyhakî / Kadı Iyâz, Şifa / Hafâcî, Şerhu'ş-Şifâ / Ali el-Kârî / Halebî | 拜哈基 / 嘎迪·伊亚德《治愈》/ 哈法吉《〈治愈〉注释》/ 阿里·嘎里 / 哈莱比 |
+| Heysemî, Mecmeu'z-Zevâid / Kenzü'l-Ummâl / Feyzü'l-Kadîr / Keşfü'l-Hafâ / Nebhânî, Hüccetullah | 海赛米《增补总汇》/《工人宝库》/ 穆纳维《全能者的恩流》/ 阿吉卢尼《隐晦的揭示》/ 奈卜哈尼《真主对众世界的论证》 |
+| Hilyetü'l-Evliyâ / Delâilü'n-Nübüvve / el-Müstedrek / Müsned | 《贤者的装饰》/《先知身份的证据》/《圣训补遗》/《穆斯奈德圣训集》（艾哈迈德的：《艾哈迈德圣训集》） |
+| Bedir / Uhud / Huneyn / Hudeybiye / Hayber / Tebük | 白德尔 / 吴侯德 / 侯奈因 / 侯代比亚 / 海巴尔 / 台布克 |
+| Bağdad / Şam / Haleb / Mısır / Yemen / Habeş / İran / Hind | 巴格达 / 大马士革 / 阿勒颇 / 埃及 / 也门 / 阿比西尼亚 / 伊朗 / 印度 |
+| Rusya, Rus / İngiliz / Yunan / Ermeni, Taşnak / Kosturma / Volga | 俄国、俄国人 / 英国人 / 希腊 / 亚美尼亚人、达什纳克党 / 科斯特罗马 / 伏尔加河 |
+| Mercury, Mars… / Kehkeşan / Manzume-i Şemsiye | 水星、火星…… / 银河 / 太阳系 |
