@@ -1,6 +1,11 @@
 # Risale-i Nur Külliyatı — Türkçe aslı (sayfa sayfa)
 
-Bu depoda yalnızca Külliyat'ın Türkçe aslı durur: 50 kitap, 10.579 sayfa. Çeviri ya da araç içermez; metinler kaynaktaki hâliyle, değiştirilmeden saklanır.
+Bu depoda Külliyat'ın Türkçe aslı durur: 50 kitap, 10.579 sayfa. Asıl metinler kaynaktaki hâliyle, değiştirilmeden saklanır.
+
+Çince çeviri ayrı bir klasördedir: `cince_ceviri/` (şimdilik `01_sozler`).
+- `TERIMLER.md`: çeviri kuralları ve terim sözlüğü
+- `01_sozler/bolumler/`: her Söz ayrı dosyada; `sozler_zh_tam.md`: kitabın tamamı
+- `01_sozler/sozler_zh.jsonl`: aslındaki sayfa numaralarıyla sayfa sayfa
 
 Kaynak: https://risaleoku.com — Envar Neşriyat baskısı. Sayfa numaraları sitedeki (kitaptaki) sayfa numaralarıdır.
 

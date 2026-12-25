@@ -197,7 +197,7 @@ Muhammed 穆罕默德；Ahmed 艾哈迈德；Âdem 阿丹；Nuh 努哈；İbrahi
 | ihtar / tenbih / elhasıl / sual–elcevab | 提醒 / 警示 / 总之 / 问——答 |
 | fihrist / konferans / münacat | 目录 / 讲演 / 祷词 |
 
-### 补充术语（第一至第九言中确定）
+### 补充术语
 | 原文 | 译名 |
 |---|---|
 | sikke / hâtem / turra | 印记 / 印玺 / 花押 |
@@ -244,3 +244,52 @@ Muhammed 穆罕默德；Ahmed 艾哈迈德；Âdem 阿丹；Nuh 努哈；İbrahi
 | mesel / temsil（作者以 16:60、30:27 为比喻之据，不用马坚“典型”） | 譬喻 / 比喻 |
 | fecir / zuhr / asr / mağrib / işâ（时刻） | 拂晓 / 晌午 / 晡时 / 日落 / 宵时 |
 | binler | 成千上万（不用“千万”）；yüzbinler 数十万；milyonlar 千百万 |
+| 引经中的代词 | 指真主一律用“祂/祢”，马坚译文的“他/你”亦照改（指代两可而作者据以立论者除外） |
+| vahdet（真主的属性，与 vücub-u vücud 并举） | 独一；与 kesret（繁多）相对时：统一 |
+| mülhid / ilhad | 悖教者 / 悖教 |
+| zındık / zındıka | 异端之徒 / 异端 |
+| bid'a | 异端新俗 |
+| münafık | 伪信者 |
+| mâşâallah / bârekâllah | 真主所愿，何其美妙！ / 愿真主赐福！ |
+| şahs-ı manevî | 精神人格 |
+| velayet / risalet / nübüvvet | 贤者之品 / 使者之职 / 先知之职 |
+| a'lâ-yı illiyyîn / esfel-i safilîn | 最崇高的顶端 / 最低贱的底层 |
+| ahsen-i takvim | 最美的形态 |
+| levh-i mahv-isbat | 抹去与确立之牌 |
+| mukadderat / mikdar | 定数 / 定量 |
+| mahkeme-i kübra / saadet-i uzma | 最高的大法庭 / 至大的幸福 |
+| sırr-ı teklif | 责成的奥秘 |
+| şecere-i hilkat | 创造之树 |
+| sır（精微官能之一） | 秘奥 |
+| kesb | 营求 |
+| sahib-i huzur, huzur-u daimî | （恒常）与主同在的境界 |
+| âdetullah | 真主的常道 |
+| ümmet | 教民 |
+| huri | （天堂）仙女 |
+| ebdal / aktab | 替代者 / 枢纽贤者 |
+| Muhyî / Mümît | 赐生命者 / 使之死亡者 |
+| Hafîz / hafîziyet | 护存者 / 护存之权 |
+| Vedud / Hannan / Latif | 至爱者 / 慈怜者 / 和蔼精微者 |
+| Musavvir / Mukaddir / Munazzım | 赋形者 / 定度者 / 整序者 |
+| Mün'im / Muhsin | 施恩者 / 施惠者 |
+| Mâlik-ül Mülk | 国权之主 |
+| Muhbir-i Sadık / Hâtem-ül Enbiya | 诚实的报信者 / 众先知的封印 |
+| şakk-ı kamer | 月亮破裂 |
+| Sidret-ül Münteha / Kab-ı Kavseyn | 极境的酸枣树 / 两弓之距 |
+| neş'e-i ûlâ / neş'e-i uhra | 最初的创生 / 再次的创生 |
+| acb-üz zeneb | 尾骨 |
+| esîr | 以太 |
+| İşrakiyyun / Meşaiyyun / Sofestaî | 照明学派 / 逍遥学派 / 诡辩派 |
+| mütekellimîn / İlm-i Kelâm / usûl-ül fıkıh | 教义学家 / 教义学 / 教法原理学 |
+| Matüridî / Eş'arî | 马图里迪派 / 艾什尔里派 |
+| incizab / cezbe / cazibe | 被吸引 / 神往 / 引力 |
+| i'dam-ı ebedî | 永恒的处决 |
+| muaraza（对《古兰经》） | 抗衡 |
+| Deccal / Süfyan / Mehdi / Ye'cüc-Me'cüc | 旦扎勒 / 苏富扬 / 马赫迪 / 雅朱者、马朱者 |
+| Tevrat / İncil / Zebur | 《讨拉特》/《引支勒》/《宰逋尔》 |
+| Ebu Cehil / Müseylime-i Kezzab | 艾卜·哲海勒 / 说谎者穆赛利迈 |
+| Taberânî / Aclûnî / İhyâ | 塔白拉尼 / 阿吉卢尼《隐晦的揭示》/ 安萨里《圣学复苏》 |
+| Cevşen-ül Kebir / Katre Risalesi / Risale-i Hamîdiye | 《大铠甲》/《水滴篇》/《哈米迪耶论》 |
+| Mi'rac / Kader / Münacat Risalesi | 《登霄篇》/《前定篇》/《祷词篇》 |
+| Gençlik Rehberi / İhtiyar Risalesi / İktisad Risalesi | 《青年指南》/《老年人篇》/《节俭篇》 |
+| kuruş / lira | 库鲁什 / 里拉 |
