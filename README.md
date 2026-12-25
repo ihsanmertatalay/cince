@@ -6,7 +6,7 @@ Bu depoda Külliyat'ın Türkçe aslı durur: 50 kitap, 10.579 sayfa. Asıl meti
 - `bolumler/`: bölümler ayrı dosyalarda; `<kod>_zh_tam.md`: kitabın tamamı
 - `<kod>_zh.jsonl`: aslındaki sayfa numaralarıyla sayfa sayfa
 
-`cince_ceviri/TERIMLER.md`: çeviri kuralları ve terim sözlüğü
+`cince_ceviri/TERIMLER.md`: çeviri kuralları ve terim sözlüğü; `TERIMLER_EK.md`: 5–15. kitaplar için ek terimler
 
 Kaynak: https://risaleoku.com — Envar Neşriyat baskısı. Sayfa numaraları sitedeki (kitaptaki) sayfa numaralarıdır.
 
